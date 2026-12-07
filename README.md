@@ -3,7 +3,7 @@
 Tabii Dublaj Chrome eklentisinin bilgisayarınızda çalışan ses motoru.
 
 ## Kurulum
-1. [Releases](../../releases/latest) sayfasından `TabiiDublajKurulum.zip` dosyasını indirin.
+1. [TabiiDublajKurulum.zip](https://github.com/circassian1977-byte/tabii-dublaj-kurulum/raw/main/TabiiDublajKurulum.zip) dosyasını indirin.
 2. Zip'e sağ tıklayıp **Tümünü ayıkla** deyin.
 3. `Kur.bat` dosyasına çift tıklayın. Yönetici izni gerekmez, yaklaşık 10 dakika sürer.
 
